@@ -1,0 +1,34 @@
+# Version control and CI
+.git
+.github
+.gitignore
+
+# Build output
+**/bin/
+**/obj/
+**/TestResults/
+**/*.trx
+
+# Not needed to build the application image
+docs/
+tests/
+docker-compose.yml
+README.md
+LICENSE
+**/*.md
+
+# Local-only configuration, data, and IDE files
+.env
+.env.*
+data/
+*.db
+*.sqlite
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Docker files themselves
+Dockerfile
+.dockerignore
